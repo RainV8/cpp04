@@ -29,5 +29,10 @@ int main()
     meta->makeSound();
     animal->makeSound();
 
+    delete meta;
+    delete i;
+    delete j;
+    delete animal;
+
     return 0;
 }
